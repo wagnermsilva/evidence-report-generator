@@ -1,0 +1,12 @@
+{
+  "name": "evidence-report-generator",
+  "version": "0.1.0",
+  "description": "Gera um relatório HTML de execução de testes a partir de pastas de evidências por passo.",
+  "license": "MIT",
+  "private": true,
+  "bin": { "gerar-relatorio": "src/gerar-relatorio.js" },
+  "scripts": {
+    "exemplo": "node src/gerar-relatorio.js --evidencias exemplo/evidencias --resultados exemplo/resultados.json --saida exemplo/relatorio --titulo \"Relatório de execução: QARENA\" --ambiente \"QARENA (ambiente público) · Cypress 14.5.4\""
+  },
+  "engines": { "node": ">=18" }
+}

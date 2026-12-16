@@ -1,0 +1,13 @@
+[
+  { "area": "Home", "cenario": "Cenários 01 a 03", "status": "passou" },
+  { "area": "Home", "cenario": "Cenário 04", "status": "passou" },
+  { "area": "Home", "cenario": "Cenário 05", "status": "passou" },
+  { "area": "Cadastro", "cenario": "Cenário 01", "status": "passou" },
+  { "area": "Cadastro", "cenario": "Cenário 02", "status": "passou" },
+  { "area": "Cadastro", "cenario": "Cenário 03", "status": "falhou", "observacao": "O ambiente criou a conta com senha e confirmação diferentes, contra o requisito publicado pelo QARENA." },
+  { "area": "Cadastro", "cenario": "Cenário 04", "status": "falhou", "observacao": "O ambiente criou a conta sem o aceite dos termos." },
+  { "area": "Login", "cenario": "Cenário 01", "status": "passou" },
+  { "area": "Login", "cenario": "Cenário 02", "status": "passou" },
+  { "area": "Login", "cenario": "Cenário 04", "status": "falhou", "observacao": "O usuário com perfil Bloqueado entrou na área logada." },
+  { "area": "Login", "cenario": "Cenário 06", "status": "falhou", "observacao": "O botão Entrar ficou habilitado com os campos vazios." }
+]
